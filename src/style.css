@@ -1,0 +1,346 @@
+body {
+  margin: 0;
+  background: #f4f5f9;
+  font-family: Inter, sans-serif;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: #fff;
+  border-right: 1px solid #ddd;
+  padding: 16px;
+}
+
+.nodeCard {
+  padding: 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  cursor: grab;
+}
+
+.canvasWrap {
+  flex: 1;
+  background: #eef1f6;
+  padding: 12px;
+}
+
+.panel {
+  width: 320px;
+  background: #fff;
+  border-left: 1px solid #ddd;
+  padding: 16px;
+}
+.nodeBox {
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  width: fit-content;
+  min-width: 130px;
+  position: relative;
+}
+
+.react-flow__handle {
+  width: 12px !important;
+  height: 12px !important;
+  background: #000 !important;
+  border: 2px solid white !important;
+  border-radius: 50% !important;
+  z-index: 5;
+}
+
+/* Position handles clearly outside node */
+.react-flow__handle-left {
+  left: -8px !important;
+}
+
+.react-flow__handle-right {
+  right: -8px !important;
+}
+
+.input {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.btnPrimary {
+  background: #1976d2;
+  padding: 8px 12px;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.smallBtn {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #1976d2;
+  background: white;
+  cursor: pointer;
+}
+
+.logsBox {
+  margin-top: 12px;
+  padding: 10px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.reactflow-wrapper {
+  height: 100%;
+}
+.canvasWrap {
+  flex: 1;
+  height: 100%;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  backdrop-filter: blur(3px);
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modalBox {
+  background: #fff;
+  padding: 20px;
+  width: 420px;
+  max-height: 70vh;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.logsContainer {
+  flex: 1;
+  margin: 10px 0;
+  padding: 10px;
+  background: #fafafa;
+  border-radius: 8px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+}
+
+/* Validation tooltip */
+.validationTooltip {
+  background: #fff6f6;
+  color: #b52b2b;
+  border: 1px solid #f2c7c7;
+  padding: 8px 10px;
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  font-size: 13px;
+  max-width: 260px;
+  line-height: 1.2;
+}
+
+/* Context menu */
+.nodeContextMenu {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(15, 15, 15, 0.08);
+  min-width: 160px;
+  overflow: hidden;
+}
+
+.nodeContextMenu .contextItem {
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #222;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nodeContextMenu .contextItem:hover {
+  background: #f5f6f8;
+}
+
+/* small visual polish for nodes */
+.nodeBox {
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.react-flow__node:hover .nodeBox {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(20, 20, 20, 0.06);
+}
+
+.confirmOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+}
+
+.confirmBox {
+  background: white;
+  padding: 20px;
+  width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.14);
+}
+
+.confirmBox h3 {
+  margin: 0 0 10px 0;
+}
+
+/* Canvas container */
+.canvasWrap {
+  background: #f5f7fa;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  font-family: Inter, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  padding: 18px;
+}
+
+.sidebar h3 {
+  margin-bottom: 10px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.nodeBtn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #f3f4f6;
+  border-radius: 8px;
+  cursor: grab;
+  border: 1px solid #e5e7eb;
+  transition: 0.15s ease;
+}
+
+.nodeBtn:hover {
+  background: #e5e7eb;
+}
+
+/* Node Form Panel */
+.panel {
+  width: 320px;
+  background: #ffffff;
+  padding: 20px;
+  border-left: 1px solid #e5e7eb;
+}
+
+.panel h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.input,
+.select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+/* Buttons */
+.btnPrimary {
+  padding: 8px 12px;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.btnPrimary:hover {
+  background: #1d4ed8;
+}
+
+.smallBtn {
+  padding: 6px 8px;
+  background: #f3f4f6;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+}
+
+.smallBtn:hover {
+  background: #e5e7eb;
+}
+
+/* Tooltip */
+.validationTooltip {
+  animation: fadeIn 0.15s ease-out;
+}
+
+/* Context menu */
+.nodeContextMenu {
+  animation: fadeInUp 0.12s ease-out;
+  min-width: 140px;
+}
+
+.contextItem {
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.1s;
+}
+
+.contextItem:hover {
+  background: #f3f4f6;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
